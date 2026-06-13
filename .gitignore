@@ -1,0 +1,42 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ChromaDB data
+chroma_data/
+*.db
+
+# RAG cache
+.cache/
+*.pkl
+
+# PDF files (too large for GitHub — add your own)
+*.pdf
+
+# Node
+node_modules/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
